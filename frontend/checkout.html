@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout - OnHeels</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Checkout</h1>
+        <a href="index.html">Back to Stores</a>
+    </header>
+    <main>
+        <div id="checkout-items"></div>
+        <h2>Payment</h2>
+        <form id="checkout-form">
+            <label>
+                Payment Method:
+                <select name="paymentMethod" required>
+                    <option value="credit_card">Credit Card</option>
+                    <option value="debit_card">Debit Card</option>
+                    <option value="paypal">PayPal</option>
+                </select>
+            </label>
+            <input type="text" name="cardNumber" placeholder="Card Number" />
+            <input type="text" name="expiryDate" placeholder="MM/YY" />
+            <input type="text" name="cvv" placeholder="CVV" />
+            <input type="text" name="holderName" placeholder="Card Holder Name" />
+            <button type="submit">Pay</button>
+        </form>
+        <div id="payment-result"></div>
+    </main>
+    <script src="js/checkout.js"></script>
+</body>
+</html>
